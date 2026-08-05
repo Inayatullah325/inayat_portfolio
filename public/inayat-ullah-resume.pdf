@@ -1,0 +1,51 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 898 >>
+stream
+BT /F1 11 Tf 56 760 Td 16 TL
+(Inayat Ullah) Tj T*
+(Flutter Mobile Application Developer) Tj T*
+(Peshawar, Pakistan | +92 340 8285176 | inaytakhn@gmail.com) Tj T*
+(github.com/Inayatullah325 | linkedin.com/in/inayat-ullah-11494929b) Tj T*
+() Tj T*
+(EDUCATION) Tj T*
+(BS Computer Science, University of Chitral \(2019-2023\), CGPA 3.04/4.00) Tj T*
+() Tj T*
+(SKILLS) Tj T*
+(Flutter, Dart, Firebase, REST API, SQLite, Hive, Provider, Riverpod, GetX,) Tj T*
+(MVVM, Clean Architecture, Push Notifications, Generative AI, Prompt Engineering) Tj T*
+() Tj T*
+(PROJECTS) Tj T*
+(Event Ease - Flutter + Firebase + Provider event management app) Tj T*
+(Smart Bachat - Expense tracker with SQLite and charts) Tj T*
+(KP InternMate - Intern management app with CRUD and Provider) Tj T*
+(News API - Real-time news app using REST APIs) Tj T*
+(Flutter Internship Tasks - Practice apps with clean architecture) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1260
+%%EOF
